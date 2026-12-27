@@ -10,4 +10,4 @@ end
 
 gem 'asciidoctor', '~> 1.5.4'
 gem 'rake-jekyll', '~> 1.1.0'
-gem 'pygments.rb', '~> 1.1.2'
+gem 'pygments.rb', '~> 3.0'
