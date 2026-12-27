@@ -10,19 +10,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: setup
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
 
-      - name: setup ruby
+      - name: setup ruby & install dependencies
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: 2.6
+          bundler-cache: true
 
-      - name: install dependencies & build site
-        uses: limjh16/jekyll-action-ts@v2
-        with:
-          enable_cache: true
+      - name: build site
+        run: bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+
       - name: deploy
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./_site
