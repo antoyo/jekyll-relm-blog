@@ -465,6 +465,15 @@ use super::search_view::Msg::ShowInfoBar as SearchViewShowInfoBar;">
 
         
 
+
+<div class="alert-box warning unmaintained text-center"><p><strong>Relm is no longer maintained.</strong> Please use <a href="https://relm4.org">Relm4</a> instead.</p>
+</div>
+
+
+
+
+        
+
 <div id="masthead-no-image-header">
     <div class="row">
         <div class="small-12 columns">
@@ -506,25 +515,25 @@ It&#8217;s an alternative to a glade file.</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-w">    </span><span class="tok-n">view</span><span class="tok-o">!</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">        </span><span class="tok-n">gtk</span><span class="tok-o">::</span><span class="tok-n">Window</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">            </span><span class="tok-n">gtk</span><span class="tok-o">::</span><span class="tok-nb">Box</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">                </span><span class="tok-n">orientation</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-n">Vertical</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">                </span><span class="tok-n">gtk</span><span class="tok-o">::</span><span class="tok-n">Button</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">                    </span><span class="tok-n">clicked</span><span class="tok-w"> </span><span class="tok-o">=&gt;</span><span class="tok-w"> </span><span class="tok-n">Msg</span><span class="tok-o">::</span><span class="tok-n">Increment</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">                    </span><span class="tok-n">label</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-s">&quot;+&quot;</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">                </span><span class="tok-p">},</span><span class="tok-w"></span>
-<span class="tok-w">                </span><span class="tok-n">gtk</span><span class="tok-o">::</span><span class="tok-n">Label</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">                    </span><span class="tok-n">text</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-o">&amp;</span><span class="tok-bp">self</span><span class="tok-p">.</span><span class="tok-n">model</span><span class="tok-p">.</span><span class="tok-n">counter</span><span class="tok-p">.</span><span class="tok-n">to_string</span><span class="tok-p">(),</span><span class="tok-w"></span>
-<span class="tok-w">                </span><span class="tok-p">},</span><span class="tok-w"></span>
-<span class="tok-w">                </span><span class="tok-n">gtk</span><span class="tok-o">::</span><span class="tok-n">Button</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">                    </span><span class="tok-n">clicked</span><span class="tok-w"> </span><span class="tok-o">=&gt;</span><span class="tok-w"> </span><span class="tok-n">Msg</span><span class="tok-o">::</span><span class="tok-n">Decrement</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">                    </span><span class="tok-n">label</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-s">&quot;-&quot;</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">                </span><span class="tok-p">},</span><span class="tok-w"></span>
-<span class="tok-w">            </span><span class="tok-p">},</span><span class="tok-w"></span>
-<span class="tok-w">            </span><span class="tok-n">delete_event</span><span class="tok-p">(</span><span class="tok-n">_</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">_</span><span class="tok-p">)</span><span class="tok-w"> </span><span class="tok-o">=&gt;</span><span class="tok-w"> </span><span class="tok-p">(</span><span class="tok-n">Msg</span><span class="tok-o">::</span><span class="tok-n">Quit</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">Inhibit</span><span class="tok-p">(</span><span class="tok-kc">false</span><span class="tok-p">)),</span><span class="tok-w"></span>
-<span class="tok-w">        </span><span class="tok-p">}</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-p">}</span><span class="tok-w"></span></code></pre>
+<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-w">    </span><span class="tok-n">view</span><span class="tok-o">!</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">        </span><span class="tok-n">gtk</span><span class="tok-p">::</span><span class="tok-n">Window</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">            </span><span class="tok-n">gtk</span><span class="tok-p">::</span><span class="tok-nb">Box</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">                </span><span class="tok-n">orientation</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-nc">Vertical</span><span class="tok-p">,</span>
+<span class="tok-w">                </span><span class="tok-n">gtk</span><span class="tok-p">::</span><span class="tok-n">Button</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">                    </span><span class="tok-n">clicked</span><span class="tok-w"> </span><span class="tok-o">=&gt;</span><span class="tok-w"> </span><span class="tok-n">Msg</span><span class="tok-p">::</span><span class="tok-n">Increment</span><span class="tok-p">,</span>
+<span class="tok-w">                    </span><span class="tok-n">label</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-s">&quot;+&quot;</span><span class="tok-p">,</span>
+<span class="tok-w">                </span><span class="tok-p">},</span>
+<span class="tok-w">                </span><span class="tok-n">gtk</span><span class="tok-p">::</span><span class="tok-n">Label</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">                    </span><span class="tok-n">text</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-kp">&amp;</span><span class="tok-nc">self</span><span class="tok-p">.</span><span class="tok-n">model</span><span class="tok-p">.</span><span class="tok-n">counter</span><span class="tok-p">.</span><span class="tok-n">to_string</span><span class="tok-p">(),</span>
+<span class="tok-w">                </span><span class="tok-p">},</span>
+<span class="tok-w">                </span><span class="tok-n">gtk</span><span class="tok-p">::</span><span class="tok-n">Button</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">                    </span><span class="tok-n">clicked</span><span class="tok-w"> </span><span class="tok-o">=&gt;</span><span class="tok-w"> </span><span class="tok-n">Msg</span><span class="tok-p">::</span><span class="tok-n">Decrement</span><span class="tok-p">,</span>
+<span class="tok-w">                    </span><span class="tok-n">label</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-s">&quot;-&quot;</span><span class="tok-p">,</span>
+<span class="tok-w">                </span><span class="tok-p">},</span>
+<span class="tok-w">            </span><span class="tok-p">},</span>
+<span class="tok-w">            </span><span class="tok-n">delete_event</span><span class="tok-p">(</span><span class="tok-n">_</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">_</span><span class="tok-p">)</span><span class="tok-w"> </span><span class="tok-o">=&gt;</span><span class="tok-w"> </span><span class="tok-p">(</span><span class="tok-n">Msg</span><span class="tok-p">::</span><span class="tok-n">Quit</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">Inhibit</span><span class="tok-p">(</span><span class="tok-kc">false</span><span class="tok-p">)),</span>
+<span class="tok-w">        </span><span class="tok-p">}</span>
+<span class="tok-w">    </span><span class="tok-p">}</span></code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -552,18 +561,18 @@ It&#8217;s an alternative to a glade file.</p>
 <h3 id="declare-widgets">Declare widgets</h3>
 <div class="listingblock">
 <div class="content">
-<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-w">    </span><span class="tok-n">view</span><span class="tok-o">!</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">        </span><span class="tok-n">gtk</span><span class="tok-o">::</span><span class="tok-n">Window</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">            </span><span class="tok-n">gtk</span><span class="tok-o">::</span><span class="tok-nb">Box</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">                </span><span class="tok-n">gtk</span><span class="tok-o">::</span><span class="tok-n">Button</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">                    </span><span class="tok-n">label</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-s">&quot;+&quot;</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">                </span><span class="tok-p">},</span><span class="tok-w"></span>
-<span class="tok-w">                </span><span class="tok-n">gtk</span><span class="tok-o">::</span><span class="tok-n">Button</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">                    </span><span class="tok-n">label</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-s">&quot;-&quot;</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">                </span><span class="tok-p">},</span><span class="tok-w"></span>
-<span class="tok-w">            </span><span class="tok-p">},</span><span class="tok-w"></span>
-<span class="tok-w">        </span><span class="tok-p">}</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-p">}</span><span class="tok-w"></span></code></pre>
+<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-w">    </span><span class="tok-n">view</span><span class="tok-o">!</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">        </span><span class="tok-n">gtk</span><span class="tok-p">::</span><span class="tok-n">Window</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">            </span><span class="tok-n">gtk</span><span class="tok-p">::</span><span class="tok-nb">Box</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">                </span><span class="tok-n">gtk</span><span class="tok-p">::</span><span class="tok-n">Button</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">                    </span><span class="tok-n">label</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-s">&quot;+&quot;</span><span class="tok-p">,</span>
+<span class="tok-w">                </span><span class="tok-p">},</span>
+<span class="tok-w">                </span><span class="tok-n">gtk</span><span class="tok-p">::</span><span class="tok-n">Button</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">                    </span><span class="tok-n">label</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-s">&quot;-&quot;</span><span class="tok-p">,</span>
+<span class="tok-w">                </span><span class="tok-p">},</span>
+<span class="tok-w">            </span><span class="tok-p">},</span>
+<span class="tok-w">        </span><span class="tok-p">}</span>
+<span class="tok-w">    </span><span class="tok-p">}</span></code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -582,8 +591,8 @@ Everytime we nest a widget within the <code>{}</code> of another widget, we set 
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-w">    </span><span class="tok-n">SearchView</span><span class="tok-p">((</span><span class="tok-nb">None</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">SearchItemsType</span><span class="tok-o">::</span><span class="tok-n">All</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">OperationMode</span><span class="tok-o">::</span><span class="tok-n">ItemActions</span><span class="tok-p">))</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-p">}</span><span class="tok-w"></span></code></pre>
+<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-w">    </span><span class="tok-n">SearchView</span><span class="tok-p">((</span><span class="tok-nb">None</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">SearchItemsType</span><span class="tok-p">::</span><span class="tok-n">All</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">OperationMode</span><span class="tok-p">::</span><span class="tok-n">ItemActions</span><span class="tok-p">))</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">    </span><span class="tok-p">}</span></code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -595,14 +604,14 @@ For instance, in this case:</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-w">    </span><span class="tok-k">fn</span> <span class="tok-nf">model</span><span class="tok-p">(</span><span class="tok-w"></span>
-<span class="tok-w">        </span><span class="tok-n">relm</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-o">&amp;</span><span class="tok-n">relm</span><span class="tok-o">::</span><span class="tok-n">Relm</span><span class="tok-o">&lt;</span><span class="tok-n">Self</span><span class="tok-o">&gt;</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">        </span><span class="tok-n">params</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-p">(</span><span class="tok-w"></span>
-<span class="tok-w">            </span><span class="tok-nb">Option</span><span class="tok-o">&lt;</span><span class="tok-nb">String</span><span class="tok-o">&gt;</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">            </span><span class="tok-n">SearchItemsType</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">            </span><span class="tok-n">OperationMode</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">        </span><span class="tok-p">),</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-p">)</span><span class="tok-w"> </span><span class="tok-o">-&gt;</span><span class="tok-w"> </span><span class="tok-n">Model</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span></code></pre>
+<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-w">    </span><span class="tok-k">fn</span><span class="tok-w"> </span><span class="tok-nf">model</span><span class="tok-p">(</span>
+<span class="tok-w">        </span><span class="tok-n">relm</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-kp">&amp;</span><span class="tok-nc">relm</span><span class="tok-p">::</span><span class="tok-n">Relm</span><span class="tok-o">&lt;</span><span class="tok-bp">Self</span><span class="tok-o">&gt;</span><span class="tok-p">,</span>
+<span class="tok-w">        </span><span class="tok-n">params</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-p">(</span>
+<span class="tok-w">            </span><span class="tok-nb">Option</span><span class="tok-o">&lt;</span><span class="tok-nb">String</span><span class="tok-o">&gt;</span><span class="tok-p">,</span>
+<span class="tok-w">            </span><span class="tok-n">SearchItemsType</span><span class="tok-p">,</span>
+<span class="tok-w">            </span><span class="tok-n">OperationMode</span><span class="tok-p">,</span>
+<span class="tok-w">        </span><span class="tok-p">),</span>
+<span class="tok-w">    </span><span class="tok-p">)</span><span class="tok-w"> </span><span class="tok-p">-&gt;</span><span class="tok-w"> </span><span class="tok-nc">Model</span><span class="tok-w"> </span><span class="tok-p">{</span></code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -616,12 +625,12 @@ For instance, in this case:</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-w">    </span><span class="tok-n">view</span><span class="tok-o">!</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">        </span><span class="tok-cp">#[name=</span><span class="tok-s">&quot;toplevel&quot;</span><span class="tok-cp">]</span><span class="tok-w"></span>
-<span class="tok-w">        </span><span class="tok-cp">#[style_class=</span><span class="tok-s">&quot;mainwin&quot;</span><span class="tok-cp">]</span><span class="tok-w"></span>
-<span class="tok-w">        </span><span class="tok-n">gtk</span><span class="tok-o">::</span><span class="tok-n">Window</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">        </span><span class="tok-p">}</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-p">}</span><span class="tok-w"></span></code></pre>
+<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-w">    </span><span class="tok-n">view</span><span class="tok-o">!</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">        </span><span class="tok-cp">#[name=</span><span class="tok-s">&quot;toplevel&quot;</span><span class="tok-cp">]</span>
+<span class="tok-w">        </span><span class="tok-cp">#[style_class=</span><span class="tok-s">&quot;mainwin&quot;</span><span class="tok-cp">]</span>
+<span class="tok-w">        </span><span class="tok-n">gtk</span><span class="tok-p">::</span><span class="tok-n">Window</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">        </span><span class="tok-p">}</span>
+<span class="tok-w">    </span><span class="tok-p">}</span></code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -641,7 +650,7 @@ For instance, in this case:</p>
 <h4 id="the-name-widget-attribute">The <code>name</code> widget attribute</h4>
 <div class="listingblock">
 <div class="content">
-<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-cp">#[name=</span><span class="tok-s">&quot;toplevel&quot;</span><span class="tok-cp">]</span><span class="tok-w"></span></code></pre>
+<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-cp">#[name=</span><span class="tok-s">&quot;toplevel&quot;</span><span class="tok-cp">]</span></code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -655,7 +664,7 @@ It&#8217;s not always possible though.</p>
 <h4 id="the-style_class-widget-attribute">The <code>style_class</code> widget attribute</h4>
 <div class="listingblock">
 <div class="content">
-<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-cp">#[style_class=</span><span class="tok-s">&quot;mainwin&quot;</span><span class="tok-cp">]</span><span class="tok-w"></span></code></pre>
+<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-cp">#[style_class=</span><span class="tok-s">&quot;mainwin&quot;</span><span class="tok-cp">]</span></code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -663,7 +672,7 @@ It&#8217;s not always possible though.</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-n">widget</span><span class="tok-p">.</span><span class="tok-n">get_style_context</span><span class="tok-p">().</span><span class="tok-n">add_class</span><span class="tok-p">(</span><span class="tok-s">&quot;mainwin&quot;</span><span class="tok-p">);</span><span class="tok-w"></span></code></pre>
+<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-n">widget</span><span class="tok-p">.</span><span class="tok-n">get_style_context</span><span class="tok-p">().</span><span class="tok-n">add_class</span><span class="tok-p">(</span><span class="tok-s">&quot;mainwin&quot;</span><span class="tok-p">);</span></code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -682,12 +691,12 @@ In that case all the classes that you list will be added to the widget.</p>
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-n">gtk</span><span class="tok-o">::</span><span class="tok-n">Stack</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-n">child</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">        </span><span class="tok-n">fill</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-kc">true</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">        </span><span class="tok-n">expand</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-kc">true</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-p">},</span><span class="tok-w"></span>
-<span class="tok-p">},</span><span class="tok-w"></span></code></pre>
+<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-n">gtk</span><span class="tok-p">::</span><span class="tok-n">Stack</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">    </span><span class="tok-n">child</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">        </span><span class="tok-n">fill</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-nc">true</span><span class="tok-p">,</span>
+<span class="tok-w">        </span><span class="tok-n">expand</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-nc">true</span><span class="tok-p">,</span>
+<span class="tok-w">    </span><span class="tok-p">},</span>
+<span class="tok-p">},</span></code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -708,15 +717,15 @@ Note that this is called on the parent&#8201;&#8212;&#8201;in this example not o
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-n">gtk</span><span class="tok-o">::</span><span class="tok-n">Label</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-n">hexpand</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-kc">true</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-n">margin_start</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-mi">10</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-n">margin_end</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-mi">10</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-n">margin_top</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-mi">10</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-n">xalign</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-mf">0.1</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-n">yalign</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-mf">0.1</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-n">line_wrap</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-kc">true</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-n">markup</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-s">&quot;&lt;big&gt;&lt;b&gt;Empty project&lt;/b&gt;&lt;/big&gt;</span><span class="tok-se">\n\n\&quot;</span><span class="tok-s"></span>
+<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-n">gtk</span><span class="tok-p">::</span><span class="tok-n">Label</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">    </span><span class="tok-n">hexpand</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-nc">true</span><span class="tok-p">,</span>
+<span class="tok-w">    </span><span class="tok-n">margin_start</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-mi">10</span><span class="tok-p">,</span>
+<span class="tok-w">    </span><span class="tok-n">margin_end</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-mi">10</span><span class="tok-p">,</span>
+<span class="tok-w">    </span><span class="tok-n">margin_top</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-mi">10</span><span class="tok-p">,</span>
+<span class="tok-w">    </span><span class="tok-n">xalign</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-mf">0.1</span><span class="tok-p">,</span>
+<span class="tok-w">    </span><span class="tok-n">yalign</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-mf">0.1</span><span class="tok-p">,</span>
+<span class="tok-w">    </span><span class="tok-n">line_wrap</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-nc">true</span><span class="tok-p">,</span>
+<span class="tok-w">    </span><span class="tok-n">markup</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-s">&quot;&lt;big&gt;&lt;b&gt;Empty project&lt;/b&gt;&lt;/big&gt;</span><span class="tok-se">\n\n\&quot;</span>
 <span class="tok-s">}</span></code></pre>
 </div>
 </div>
@@ -740,11 +749,11 @@ If we do that, whenever the model field <code>label_contents</code> gets modifie
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-n">Text</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
+<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-n">Text</span><span class="tok-w"> </span><span class="tok-p">{</span>
 <span class="tok-w">    </span><span class="tok-c1">// Send the message SetText(self.model.text.clone()) at initialization and when</span>
 <span class="tok-w">    </span><span class="tok-c1">// the model attribute is updated.</span>
-<span class="tok-w">    </span><span class="tok-n">SetText</span><span class="tok-o">:</span><span class="tok-w"> </span><span class="tok-bp">self</span><span class="tok-p">.</span><span class="tok-n">model</span><span class="tok-p">.</span><span class="tok-n">text</span><span class="tok-p">.</span><span class="tok-n">clone</span><span class="tok-p">(),</span><span class="tok-w"></span>
-<span class="tok-p">},</span><span class="tok-w"></span></code></pre>
+<span class="tok-w">    </span><span class="tok-n">SetText</span><span class="tok-p">:</span><span class="tok-w"> </span><span class="tok-nc">self</span><span class="tok-p">.</span><span class="tok-n">model</span><span class="tok-p">.</span><span class="tok-n">text</span><span class="tok-p">.</span><span class="tok-n">clone</span><span class="tok-p">(),</span>
+<span class="tok-p">},</span></code></pre>
 </div>
 </div>
 </div>
@@ -762,10 +771,10 @@ If we do that, whenever the model field <code>label_contents</code> gets modifie
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-n">gtk</span><span class="tok-o">::</span><span class="tok-n">Window</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-n">delete_event</span><span class="tok-p">(</span><span class="tok-n">_</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">_</span><span class="tok-p">)</span><span class="tok-w"> </span><span class="tok-o">=&gt;</span><span class="tok-w"> </span><span class="tok-p">(</span><span class="tok-n">Msg</span><span class="tok-o">::</span><span class="tok-n">Quit</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">Inhibit</span><span class="tok-p">(</span><span class="tok-kc">false</span><span class="tok-p">)),</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-n">key_press_event</span><span class="tok-p">(</span><span class="tok-n">_</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">event</span><span class="tok-p">)</span><span class="tok-w"> </span><span class="tok-o">=&gt;</span><span class="tok-w"> </span><span class="tok-p">(</span><span class="tok-n">Msg</span><span class="tok-o">::</span><span class="tok-n">KeyPress</span><span class="tok-p">(</span><span class="tok-n">event</span><span class="tok-p">.</span><span class="tok-n">clone</span><span class="tok-p">()),</span><span class="tok-w"> </span><span class="tok-n">Inhibit</span><span class="tok-p">(</span><span class="tok-kc">false</span><span class="tok-p">)),</span><span class="tok-w"></span>
-<span class="tok-p">}</span><span class="tok-w"></span></code></pre>
+<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-n">gtk</span><span class="tok-p">::</span><span class="tok-n">Window</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">    </span><span class="tok-n">delete_event</span><span class="tok-p">(</span><span class="tok-n">_</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">_</span><span class="tok-p">)</span><span class="tok-w"> </span><span class="tok-o">=&gt;</span><span class="tok-w"> </span><span class="tok-p">(</span><span class="tok-n">Msg</span><span class="tok-p">::</span><span class="tok-n">Quit</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">Inhibit</span><span class="tok-p">(</span><span class="tok-kc">false</span><span class="tok-p">)),</span>
+<span class="tok-w">    </span><span class="tok-n">key_press_event</span><span class="tok-p">(</span><span class="tok-n">_</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">event</span><span class="tok-p">)</span><span class="tok-w"> </span><span class="tok-o">=&gt;</span><span class="tok-w"> </span><span class="tok-p">(</span><span class="tok-n">Msg</span><span class="tok-p">::</span><span class="tok-n">KeyPress</span><span class="tok-p">(</span><span class="tok-n">event</span><span class="tok-p">.</span><span class="tok-n">clone</span><span class="tok-p">()),</span><span class="tok-w"> </span><span class="tok-n">Inhibit</span><span class="tok-p">(</span><span class="tok-kc">false</span><span class="tok-p">)),</span>
+<span class="tok-p">}</span></code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -788,10 +797,10 @@ And that&#8217;s also what we get in the callback here, although in this case we
 <h3 id="connect-events-for-relm-components">connect events for relm components</h3>
 <div class="listingblock">
 <div class="content">
-<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-n">SearchView</span><span class="tok-p">((</span><span class="tok-nb">None</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">SearchItemsType</span><span class="tok-o">::</span><span class="tok-n">All</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">OperationMode</span><span class="tok-o">::</span><span class="tok-n">ItemActions</span><span class="tok-p">))</span><span class="tok-w"> </span><span class="tok-p">{</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-n">SearchViewSearchResultsModified</span><span class="tok-w"> </span><span class="tok-o">=&gt;</span><span class="tok-w"> </span><span class="tok-n">Msg</span><span class="tok-o">::</span><span class="tok-n">SearchResultsModified</span><span class="tok-p">,</span><span class="tok-w"></span>
-<span class="tok-w">    </span><span class="tok-n">SearchViewShowInfoBar</span><span class="tok-p">(</span><span class="tok-k">ref</span><span class="tok-w"> </span><span class="tok-n">msg</span><span class="tok-p">)</span><span class="tok-w"> </span><span class="tok-o">=&gt;</span><span class="tok-w"> </span><span class="tok-n">Msg</span><span class="tok-o">::</span><span class="tok-n">ShowInfoBar</span><span class="tok-p">(</span><span class="tok-n">msg</span><span class="tok-p">.</span><span class="tok-n">clone</span><span class="tok-p">()),</span><span class="tok-w"></span>
-<span class="tok-p">}</span><span class="tok-w"></span></code></pre>
+<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-n">SearchView</span><span class="tok-p">((</span><span class="tok-nb">None</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">SearchItemsType</span><span class="tok-p">::</span><span class="tok-n">All</span><span class="tok-p">,</span><span class="tok-w"> </span><span class="tok-n">OperationMode</span><span class="tok-p">::</span><span class="tok-n">ItemActions</span><span class="tok-p">))</span><span class="tok-w"> </span><span class="tok-p">{</span>
+<span class="tok-w">    </span><span class="tok-n">SearchViewSearchResultsModified</span><span class="tok-w"> </span><span class="tok-o">=&gt;</span><span class="tok-w"> </span><span class="tok-n">Msg</span><span class="tok-p">::</span><span class="tok-n">SearchResultsModified</span><span class="tok-p">,</span>
+<span class="tok-w">    </span><span class="tok-n">SearchViewShowInfoBar</span><span class="tok-p">(</span><span class="tok-k">ref</span><span class="tok-w"> </span><span class="tok-n">msg</span><span class="tok-p">)</span><span class="tok-w"> </span><span class="tok-o">=&gt;</span><span class="tok-w"> </span><span class="tok-n">Msg</span><span class="tok-p">::</span><span class="tok-n">ShowInfoBar</span><span class="tok-p">(</span><span class="tok-n">msg</span><span class="tok-p">.</span><span class="tok-n">clone</span><span class="tok-p">()),</span>
+<span class="tok-p">}</span></code></pre>
 </div>
 </div>
 <div class="paragraph">
@@ -801,8 +810,8 @@ Instead we must import the symbol and rename it using <code>use</code>, like so:
 </div>
 <div class="listingblock">
 <div class="content">
-<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-k">use</span><span class="tok-w"> </span><span class="tok-k">super</span><span class="tok-o">::</span><span class="tok-n">search_view</span><span class="tok-o">::</span><span class="tok-n">Msg</span><span class="tok-o">::</span><span class="tok-n">SearchResultsModified</span><span class="tok-w"> </span><span class="tok-k">as</span><span class="tok-w"> </span><span class="tok-n">SearchViewSearchResultsModified</span><span class="tok-p">;</span><span class="tok-w"></span>
-<span class="tok-k">use</span><span class="tok-w"> </span><span class="tok-k">super</span><span class="tok-o">::</span><span class="tok-n">search_view</span><span class="tok-o">::</span><span class="tok-n">Msg</span><span class="tok-o">::</span><span class="tok-n">ShowInfoBar</span><span class="tok-w"> </span><span class="tok-k">as</span><span class="tok-w"> </span><span class="tok-n">SearchViewShowInfoBar</span><span class="tok-p">;</span><span class="tok-w"></span></code></pre>
+<pre class="pygments highlight"><code data-lang="rust"><span></span><span class="tok-k">use</span><span class="tok-w"> </span><span class="tok-k">super</span><span class="tok-p">::</span><span class="tok-n">search_view</span><span class="tok-p">::</span><span class="tok-n">Msg</span><span class="tok-p">::</span><span class="tok-n">SearchResultsModified</span><span class="tok-w"> </span><span class="tok-k">as</span><span class="tok-w"> </span><span class="tok-n">SearchViewSearchResultsModified</span><span class="tok-p">;</span>
+<span class="tok-k">use</span><span class="tok-w"> </span><span class="tok-k">super</span><span class="tok-p">::</span><span class="tok-n">search_view</span><span class="tok-p">::</span><span class="tok-n">Msg</span><span class="tok-p">::</span><span class="tok-n">ShowInfoBar</span><span class="tok-w"> </span><span class="tok-k">as</span><span class="tok-w"> </span><span class="tok-n">SearchViewShowInfoBar</span><span class="tok-p">;</span></code></pre>
 </div>
 </div>
 </div>

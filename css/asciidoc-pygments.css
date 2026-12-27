@@ -1,26 +1,40 @@
+pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
 .listingblock .pygments .hll { background-color: #49483e }
 .listingblock .pygments, .listingblock .pygments code { background: #272822; color: #f8f8f2 }
-.listingblock .pygments .tok-c { color: #75715e } /* Comment */
-.listingblock .pygments .tok-err { color: #960050; background-color: #1e0010 } /* Error */
+.listingblock .pygments .tok-c { color: #959077 } /* Comment */
+.listingblock .pygments .tok-err { color: #ed007e; background-color: #1e0010 } /* Error */
+.listingblock .pygments .tok-esc { color: #f8f8f2 } /* Escape */
+.listingblock .pygments .tok-g { color: #f8f8f2 } /* Generic */
 .listingblock .pygments .tok-k { color: #66d9ef } /* Keyword */
 .listingblock .pygments .tok-l { color: #ae81ff } /* Literal */
 .listingblock .pygments .tok-n { color: #f8f8f2 } /* Name */
-.listingblock .pygments .tok-o { color: #f92672 } /* Operator */
+.listingblock .pygments .tok-o { color: #ff4689 } /* Operator */
+.listingblock .pygments .tok-x { color: #f8f8f2 } /* Other */
 .listingblock .pygments .tok-p { color: #f8f8f2 } /* Punctuation */
-.listingblock .pygments .tok-ch { color: #75715e } /* Comment.Hashbang */
-.listingblock .pygments .tok-cm { color: #75715e } /* Comment.Multiline */
-.listingblock .pygments .tok-cp { color: #75715e } /* Comment.Preproc */
-.listingblock .pygments .tok-cpf { color: #75715e } /* Comment.PreprocFile */
-.listingblock .pygments .tok-c1 { color: #75715e } /* Comment.Single */
-.listingblock .pygments .tok-cs { color: #75715e } /* Comment.Special */
-.listingblock .pygments .tok-gd { color: #f92672 } /* Generic.Deleted */
-.listingblock .pygments .tok-ge { font-style: italic } /* Generic.Emph */
+.listingblock .pygments .tok-ch { color: #959077 } /* Comment.Hashbang */
+.listingblock .pygments .tok-cm { color: #959077 } /* Comment.Multiline */
+.listingblock .pygments .tok-cp { color: #959077 } /* Comment.Preproc */
+.listingblock .pygments .tok-cpf { color: #959077 } /* Comment.PreprocFile */
+.listingblock .pygments .tok-c1 { color: #959077 } /* Comment.Single */
+.listingblock .pygments .tok-cs { color: #959077 } /* Comment.Special */
+.listingblock .pygments .tok-gd { color: #ff4689 } /* Generic.Deleted */
+.listingblock .pygments .tok-ge { color: #f8f8f2; font-style: italic } /* Generic.Emph */
+.listingblock .pygments .tok-ges { color: #f8f8f2; font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.listingblock .pygments .tok-gr { color: #f8f8f2 } /* Generic.Error */
+.listingblock .pygments .tok-gh { color: #f8f8f2 } /* Generic.Heading */
 .listingblock .pygments .tok-gi { color: #a6e22e } /* Generic.Inserted */
-.listingblock .pygments .tok-gs { font-weight: bold } /* Generic.Strong */
-.listingblock .pygments .tok-gu { color: #75715e } /* Generic.Subheading */
+.listingblock .pygments .tok-go { color: #66d9ef } /* Generic.Output */
+.listingblock .pygments .tok-gp { color: #ff4689; font-weight: bold } /* Generic.Prompt */
+.listingblock .pygments .tok-gs { color: #f8f8f2; font-weight: bold } /* Generic.Strong */
+.listingblock .pygments .tok-gu { color: #959077 } /* Generic.Subheading */
+.listingblock .pygments .tok-gt { color: #f8f8f2 } /* Generic.Traceback */
 .listingblock .pygments .tok-kc { color: #66d9ef } /* Keyword.Constant */
 .listingblock .pygments .tok-kd { color: #66d9ef } /* Keyword.Declaration */
-.listingblock .pygments .tok-kn { color: #f92672 } /* Keyword.Namespace */
+.listingblock .pygments .tok-kn { color: #ff4689 } /* Keyword.Namespace */
 .listingblock .pygments .tok-kp { color: #66d9ef } /* Keyword.Pseudo */
 .listingblock .pygments .tok-kr { color: #66d9ef } /* Keyword.Reserved */
 .listingblock .pygments .tok-kt { color: #66d9ef } /* Keyword.Type */
@@ -39,9 +53,10 @@
 .listingblock .pygments .tok-nn { color: #f8f8f2 } /* Name.Namespace */
 .listingblock .pygments .tok-nx { color: #a6e22e } /* Name.Other */
 .listingblock .pygments .tok-py { color: #f8f8f2 } /* Name.Property */
-.listingblock .pygments .tok-nt { color: #f92672 } /* Name.Tag */
+.listingblock .pygments .tok-nt { color: #ff4689 } /* Name.Tag */
 .listingblock .pygments .tok-nv { color: #f8f8f2 } /* Name.Variable */
-.listingblock .pygments .tok-ow { color: #f92672 } /* Operator.Word */
+.listingblock .pygments .tok-ow { color: #ff4689 } /* Operator.Word */
+.listingblock .pygments .tok-pm { color: #f8f8f2 } /* Punctuation.Marker */
 .listingblock .pygments .tok-w { color: #f8f8f2 } /* Text.Whitespace */
 .listingblock .pygments .tok-mb { color: #ae81ff } /* Literal.Number.Bin */
 .listingblock .pygments .tok-mf { color: #ae81ff } /* Literal.Number.Float */
